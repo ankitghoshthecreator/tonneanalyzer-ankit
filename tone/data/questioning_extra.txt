@@ -1,0 +1,30 @@
+What does this system do?
+How does the training process work?
+Why is vectorization important?
+Can you explain the architecture?
+What are the main components of the model?
+How should this pipeline be executed?
+Why do we freeze the vectorizer?
+What happens during inference?
+Can this model generalize well?
+How are features extracted from text?
+What is the purpose of this module?
+How can this model be improved?
+Why does the pipeline fail in some cases?
+Can this approach scale to larger datasets?
+What happens if the vectorizer is refitted?
+How does class imbalance affect training?
+Why are weak labels acceptable here?
+Can the model generalize beyond keywords?
+What features are most influential?
+How is probability converted to a label?
+What causes false positives in this axis?
+How should this system be evaluated?
+Can this be extended to other languages?
+Why do we freeze the feature space?
+How does logistic regression learn weights?
+why?
+how?
+what?
+really?
+Can you explain the process?
